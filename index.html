@@ -105,7 +105,7 @@
   <meta name="twitter:image" content="https://freeqr.othrys.be/og-image.svg" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="manifest" href="/manifest.json">
-  <script type="module" crossorigin src="/assets/index-CKnMF7K7.js"></script>
+  <script type="module" crossorigin src="/assets/index-JLcTbFFc.js"></script>
   <link rel="stylesheet" crossorigin href="/assets/index-CkjWX9DW.css">
 </head>
 <body>
@@ -132,7 +132,7 @@
     </div>
 
     <div class="header-actions">
-      <a href="https://othrys.be/architecture" target="_blank" rel="noopener noreferrer" class="nav-fleet-pill" title="View Sovereign Fleet Telemetry">Fleet ↗</a>
+      <a href="https://othrys.be/portfolio?browse=1&amp;category=Tools" rel="noopener noreferrer" class="nav-fleet-pill" title="Back to OTHRYS portfolio">← Portfolio</a>
       <!-- Theme Toggle Button -->
       <button type="button" id="theme-toggle" class="icon-toggle-btn" aria-label="Toggle dark/light theme" title="Toggle theme">◐</button>
     </div>
@@ -619,11 +619,11 @@
       <div class="privacy-card">
         <span class="privacy-shield-icon" aria-hidden="true">🛡️</span>
         <div>
-          <p class="eyebrow"><span class="eyebrow-dot"></span>SOVEREIGN PRIVACY GUARANTEE</p>
-          <h2 id="privacy-title">Zero Cloud Uploads. Zero Cookies. 100% Private.</h2>
+          <p class="eyebrow"><span class="eyebrow-dot"></span>PRIVACY &amp; CHOICES</p>
+          <h2 id="privacy-title">QR inputs stay local. Optional statistics require consent.</h2>
           <p>
             FreeQR operates entirely within your browser's local sandbox. When you type or paste links, passwords, or text, 
-            <strong>your QR entries never leave your device</strong>. No cookies, no third-party trackers, and no IP logs exist; only first-party cookieless page-view counts (stats.othrys.be, honoring Do Not Track / GPC, deleted after 90 days) are collected.
+            <strong>your QR entries never leave your device</strong>. No analytics cookies are set. Optional pageview statistics are sent only after you accept them. The stats service derives a daily pseudonymous hash from network and browser data; Cloudflare may separately process edge logs.
           </p>
           <div class="privacy-specs">
             <div class="spec-item">
@@ -631,8 +631,8 @@
               <span>Files and input text are kept in temporary volatile browser memory and vanish upon page reload.</span>
             </div>
             <div class="spec-item">
-              <strong>Zero Cookies Policy</strong>
-              <span>Strict compliance with EU ePrivacy Directive 2002/58/EC &amp; GDPR Article 5(3). Zero cookie consent banner required.</span>
+              <strong>Cookies and Statistics Choices</strong>
+              <span>Optional site statistics are disabled until consent. EU ePrivacy Directive 2002/58/EC Article 5(3) can apply even without analytics cookies.</span>
             </div>
             <div class="spec-item">
               <strong>Open &amp; Verifiable</strong>
@@ -740,7 +740,7 @@
         <ul>
           <li><a href="https://othrys.be/legal/terms">Terms of Service</a></li>
           <li><a href="https://othrys.be/legal/privacy">Privacy Policy</a></li>
-          <li><a href="https://othrys.be/legal/security">Security Guarantee</a></li>
+          <li><a href="https://othrys.be/legal/security">Security Information</a></li>
           <li><a href="https://othrys.be/legal/ethics">Ethics Charter</a></li>
           <li>
             <button type="button" id="cookie-status-pill" class="footer-tool-btn" title="Inspect zero-cookie status" aria-label="Cookie and Privacy Status">
@@ -773,7 +773,7 @@
     <!-- Row 3: Bottom Bar -->
     <div class="footer-bottom">
       <span data-i18n="footerRights">© 2026 OTHRYS. Built to be useful, private, and durable.</span>
-      <span class="sovereign-tag">100% Client-Side · Zero Cookies · Zero Cloud Storage</span>
+      <span class="sovereign-tag">Local QR Generation · No Analytics Cookies · Optional Statistics</span>
     </div>
   </footer>
 
@@ -862,7 +862,7 @@
   <!-- DIALOG: COOKIE & PRIVACY AUDIT -->
   <dialog id="cookie-dialog" aria-labelledby="cookie-dialog-title">
     <div class="dialog-header">
-      <h3 id="cookie-dialog-title" data-i18n="cookieGuaranteeTitle">Zero-Cookie &amp; Zero-Storage Guarantee</h3>
+      <h3 id="cookie-dialog-title" data-i18n="cookieGuaranteeTitle">Cookie and Storage Transparency</h3>
       <button type="button" id="cookie-close" class="dialog-close" aria-label="Close dialog">✕</button>
     </div>
     <div class="dialog-body">
@@ -870,10 +870,10 @@
         <!-- Injected dynamically by inspectCookies() -->
       </div>
       <p style="margin-top: 14px;" data-i18n="cookieGuaranteeText">
-        FreeQR does not use cookies or third-party trackers; only anonymous, cookieless page-view counts (stats.othrys.be, no IP stored, respecting Do Not Track / GPC, 90-day expiry) run. No cookie banner is required because zero non-essential data is stored.
+        FreeQR sets no analytics cookies. Only after you accept optional statistics does this site send a pageview to stats.othrys.be. The service derives a daily pseudonymous visitor hash from request data; the configured database deletion period is 90 days. You can change your choice using Privacy choices.
       </p>
       <p>
-        <strong>Legal Basis:</strong> Under EU ePrivacy Directive 2002/58/EC (amended by 2009/136/EC) and GDPR Article 5(3), consent banners are only required when placing tracking or non-essential cookies. Because FreeQR sets 0 tracking cookies, you are completely free from annoying cookie banners.
+        <strong>Legal Basis:</strong> EU ePrivacy Directive 2002/58/EC Article 5(3) can cover tracking without cookies. We therefore request permission before optional pageview statistics. QR generation works without consenting. See the OTHRYS Privacy Policy for the processing details.
       </p>
     </div>
     <div class="dialog-actions">
